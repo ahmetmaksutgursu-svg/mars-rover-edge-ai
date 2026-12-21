@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+
+build/
+data/
+
+mars_rover_v1_backup.py
+
+*.pptx
+TUA Astro-Hackathon-*Prototipi.zip
+
+error.log
